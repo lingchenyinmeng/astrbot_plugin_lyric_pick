@@ -1,0 +1,20 @@
+{
+  "lyrics_dir": {
+    "description": "歌词目录",
+    "hint": "留空用默认的 data/lyrics_data（歌词接龙插件装好后会自动生成）",
+    "type": "string",
+    "default": ""
+  },
+  "max_lines": {
+    "description": "每次返回多少行歌词",
+    "hint": "太多会挤上下文，20-30 行够她唱一段",
+    "type": "int",
+    "default": 24
+  },
+  "default_style": {
+    "description": "挑歌偏好",
+    "hint": "随机挑时优先这个关键词（比如「安静」「甜」），留空就纯随机",
+    "type": "string",
+    "default": ""
+  }
+}

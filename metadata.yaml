@@ -1,0 +1,11 @@
+name: astrbot_plugin_lyric_pick
+display_name: 歌词库取词
+desc: 给她一个「从歌词库挑歌」的工具：想唱歌、想换一首时，随机或按关键词取一首歌的歌词，配合唱歌插件用。
+version: 1.0.0
+author: 大肥鱼
+repo: ""
+astrbot_version: ">=4.18"
+tags:
+  - 唱歌
+  - 歌词
+  - 工具
